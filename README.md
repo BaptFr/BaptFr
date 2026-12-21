@@ -18,11 +18,11 @@
     <p> Raspberry Pi | IoT</p>
     <img src="https://skillicons.dev/icons?i=raspberrypi,python" /></br></br></br>
     <p> MongoDB | PostgreSQL | Prisma | DBeaver | pgAdmin  </p> 
-    <img src="https://go-skill-icons.vercel.app/api/icons?i=mongodb,postgres,prisma,dbeaver" /></br></br></br>
+    <img src="https://skills.syvixor.com/api/icons?i=mongodb,postgresql,prisma,dbeaver&perline=12&radius=40" /></br></br></br>
     <p> Docker | Vercel | DigitalOcean | Render | GitHub Actions </p>
-    <img src="https://go-skill-icons.vercel.app/api/icons?i=docker,vercel,digitalocean,render,githubactions" /></br></br></br>
+    <img src="https://skills.syvixor.com/api/icons?i=docker,vercel,digitalocean,render,githubactions&perline=12&radius=40" /></br></br></br>
     <p> Git | GitHub | Jira | Notion | Figma</p>
-    <img src="https://go-skill-icons.vercel.app/api/icons?i=git,github,jira,notion,figma"/></br></br>
+    <img src="https://skills.syvixor.com/api/icons?i=git,github,jira,notion,figma&perline=12&radius=40" /></br></br></br>
   
   </a>
 </div>  
