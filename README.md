@@ -11,6 +11,8 @@
 <div align="center">
     
   <br href="https://skillicons.dev">
+    <p> LangChain | LLamaIndex | ChromaDB | Gradio | Claude | AI models & APIs </p>
+    <img src="https://skills.syvixor.com/api/icons?i=langchain,llamaindex,chroma,claudeai,claudecode,huggingface&perline=12&radius=40" /></br></br></br>
     <p>  Next.js | React.js | TypeScript | JavaScript | Tailwind | SCSS/Sass | CSS3 | HTML5 | Vite | Webpack </p>
     <img src="https://skillicons.dev/icons?i=nextjs,react,typescript,js,tailwind,sass,css,html,vite,webpack" /> </br></br>
     <p> Python | FastAPI | Node.js | Express | NestJS | Postman/Apidog</p>
